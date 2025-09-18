@@ -235,3 +235,23 @@ footer {
   line-height: 22px;
   font-weight: regular;
 }
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  #page {
+    width: 90%;
+    margin: 24px auto;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+}

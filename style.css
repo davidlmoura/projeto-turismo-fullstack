@@ -68,3 +68,109 @@ main {
   color: #1b1b1b;
   margin-bottom: 36px;
 }
+
+/* Divider */
+.divider {
+  width: 100%;
+  height: 1px;
+  margin: 36px 0;
+  background-color: #d9d9d9;
+}
+
+/* Destinations section */
+.destinations {
+  margin-bottom: 36px;
+}
+
+.category {
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: bold;
+  color: #e1624f;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+h2 {
+  font-size: 32px;
+  font-weight: bold;
+  line-height: 140%;
+  color: #1b1b1b;
+  margin-bottom: 16px;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: regular;
+  color: #1b1b1b;
+  margin-bottom: 36px;
+}
+
+/* Individual destinations */
+.destination {
+  margin-bottom: 36px;
+}
+
+.destination:last-child {
+  margin-bottom: 0;
+}
+
+h3 {
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 140%;
+  color: #1b1b1b;
+  margin-bottom: 16px;
+}
+
+.destination p {
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: regular;
+  color: #1b1b1b;
+  margin-bottom: 16px;
+}
+
+/* Good for section */
+.good-for {
+  margin-bottom: 16px;
+}
+
+.good-for p {
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: bold;
+  color: #1b1b1b;
+  margin-bottom: 8px;
+}
+
+.good-for ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.good-for li {
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: bold;
+  color: #1b1b1b;
+  position: relative;
+  padding-left: 16px;
+}
+
+.good-for li::before {
+  content: "•";
+  color: #333333;
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+}
+
+/* Destination images */
+.destination img {
+  width: 100%;
+  border-radius: 28px;
+  margin-bottom: 16px;
+  object-fit: cover;
+}

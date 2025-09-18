@@ -167,10 +167,71 @@ h3 {
   font-weight: bold;
 }
 
+/* Cores específicas para cada bullet e texto */
+.good-for li.blue::before {
+  color: #0c51a7;
+  font-weight: bold;
+}
+
+.good-for li.blue {
+  color: #0c51a7;
+  font-weight: bold;
+}
+
+.good-for li.purple::before {
+  color: #591b98;
+  font-weight: bold;
+}
+
+.good-for li.purple {
+  color: #591b98;
+  font-weight: bold;
+}
+
+.good-for li.pink::before {
+  color: #e5245e;
+  font-weight: bold;
+}
+
+.good-for li.pink {
+  color: #e5245e;
+  font-weight: bold;
+}
+
+.good-for li.orange::before {
+  color: #e95e10;
+  font-weight: bold;
+}
+
+.good-for li.orange {
+  color: #e95e10;
+  font-weight: bold;
+}
+
 /* Destination images */
 .destination img {
   width: 100%;
   border-radius: 28px;
   margin-bottom: 16px;
   object-fit: cover;
+}
+
+/* Conclusion paragraph */
+.conclusion {
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: regular;
+  color: #1b1b1b;
+  margin-top: 36px;
+}
+
+/* Footer */
+footer {
+  color: #696969;
+  text-align: center;
+  padding-top: 36px;
+  padding-bottom: 24px;
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: regular;
 }

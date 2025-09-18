@@ -24,3 +24,47 @@ body {
   margin-top: 48px;
   margin-bottom: 28px;
 }
+
+/* Header */
+header {
+  margin-bottom: 24px;
+}
+
+.subtitle {
+  font-size: 16px;
+  line-height: 22px;
+  color: #e95e10;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: bold;
+  line-height: 140%;
+  color: #1b1b1b;
+}
+
+/* Main content */
+main {
+  padding: 0;
+}
+
+/* Hero image */
+.hero-image {
+  width: 100%;
+  border-radius: 28px;
+  margin-bottom: 24px;
+  object-fit: cover;
+}
+
+/* Introduction paragraph */
+.intro {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: regular;
+  font-style: italic;
+  text-align: center;
+  color: #1b1b1b;
+  margin-bottom: 36px;
+}
